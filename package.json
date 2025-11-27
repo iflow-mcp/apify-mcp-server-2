@@ -1,5 +1,5 @@
 {
-  "name": "@apify/actors-mcp-server",
+  "name": "@iflow-mcp/apify-mcp-server",
   "version": "0.5.8",
   "type": "module",
   "description": "Apify MCP Server",
